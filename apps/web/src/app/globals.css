@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f7f4ee;
+  --navy: #1b2a4a;
+  --gold: #c4a35a;
+}
+
+html,
+body {
+  background: var(--background);
+  color: var(--navy);
+}
+
+body {
+  min-height: 100dvh;
+}
+
+.safe-bottom {
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+}
+
+@media (min-width: 1024px) {
+  .safe-bottom {
+    padding-bottom: 2rem;
+  }
+}

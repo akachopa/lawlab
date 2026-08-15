@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "paths": {
+      "@lawlab/config": ["./packages/config/src/index.ts"],
+      "@lawlab/auth": ["./packages/auth/src/index.ts"],
+      "@lawlab/ai": ["./packages/ai/src/index.ts"],
+      "@lawlab/legal-engine": ["./packages/legal-engine/src/index.ts"],
+      "@lawlab/search": ["./packages/search/src/index.ts"],
+      "@lawlab/database": ["./packages/database/src/index.ts"]
+    }
+  },
+  "include": ["packages/**/*.ts", "prisma/**/*.ts", "vitest.config.ts"]
+}
